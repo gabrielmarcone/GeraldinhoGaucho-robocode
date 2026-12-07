@@ -4,10 +4,10 @@
 
 <br>
 
-<a href="#como-rodar"><img src="https://img.shields.io/badge/Java-8%2B-002776?style=for-the-badge&logo=openjdk&logoColor=FFDF00" alt="Java 8+"></a>
-<a href="https://robocode.sourceforge.io"><img src="https://img.shields.io/badge/Robocode-AdvancedRobot-009C3B?style=for-the-badge&labelColor=002776" alt="Robocode AdvancedRobot"></a>
-<img src="https://img.shields.io/badge/Modo-1v1-FFDF00?style=for-the-badge&labelColor=009C3B" alt="Modo 1v1">
-<img src="https://img.shields.io/badge/Copa-2026-009C3B?style=for-the-badge&labelColor=FFDF00" alt="Copa 2026">
+<a href="#como-rodar"><img src="assets/selo-java.svg" height="30" alt="Java 8+"></a>
+<a href="https://robocode.sourceforge.io"><img src="assets/selo-robocode.svg" height="30" alt="Robocode AdvancedRobot"></a>
+<img src="assets/selo-modo.svg" height="30" alt="Modo 1v1">
+<img src="assets/selo-copa.svg" height="30" alt="Copa 2026">
 
 <br><br>
 
@@ -251,21 +251,21 @@ GeraldinhoGaucho-robocode/
 <img src="https://images.weserv.nl/?url=github.com/ccaiomatos.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="120" alt="Foto de Caio Cordeiro Matos"><br>
 <sub><b>Caio Cordeiro Matos</b></sub>
 </a><br>
-<a href="https://github.com/ccaiomatos"><img src="https://img.shields.io/badge/GitHub-ccaiomatos-009C3B?style=flat-square&logo=github&logoColor=white&labelColor=002776" alt="GitHub de Caio"></a>
+<a href="https://github.com/ccaiomatos"><img src="assets/gh-ccaiomatos.svg" height="26" alt="GitHub de Caio"></a>
 </td>
 <td align="center" valign="top" width="260">
 <a href="https://github.com/gabrielmarcone">
 <img src="https://images.weserv.nl/?url=github.com/gabrielmarcone.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="120" alt="Foto de Gabriel Marcone Magalhães Santos"><br>
 <sub><b>Gabriel Marcone Magalhães Santos</b></sub>
 </a><br>
-<a href="https://github.com/gabrielmarcone"><img src="https://img.shields.io/badge/GitHub-gabrielmarcone-009C3B?style=flat-square&logo=github&logoColor=white&labelColor=002776" alt="GitHub de Gabriel"></a>
+<a href="https://github.com/gabrielmarcone"><img src="assets/gh-gabrielmarcone.svg" height="26" alt="GitHub de Gabriel"></a>
 </td>
 <td align="center" valign="top" width="260">
 <a href="https://github.com/joaoguilhermedss">
 <img src="https://images.weserv.nl/?url=github.com/joaoguilhermedss.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="120" alt="Foto de João Guilherme dos Santos Souza"><br>
 <sub><b>João Guilherme dos Santos Souza</b></sub>
 </a><br>
-<a href="https://github.com/joaoguilhermedss"><img src="https://img.shields.io/badge/GitHub-joaoguilhermedss-009C3B?style=flat-square&logo=github&logoColor=white&labelColor=002776" alt="GitHub de João Guilherme"></a>
+<a href="https://github.com/joaoguilhermedss"><img src="assets/gh-joaoguilhermedss.svg" height="26" alt="GitHub de João Guilherme"></a>
 </td>
 </tr>
 </table>
