@@ -236,11 +236,8 @@ O placar final fica em `resultado.txt`. O mesmo arquivo `.battle` também abre p
 ```text
 GeraldinhoGaucho-robocode/
 ├── GeraldinhoGaucho.java   código completo do robô (pacote ccgmjg)
-├── assets/                 imagens deste README
-└── .vscode/settings.json   aponta o VS Code para o robocode.jar
+└── assets/                 imagens deste README
 ```
-
-O `.vscode/settings.json` espera o Robocode em `C:\robocode`. Se o seu estiver em outro lugar, ajuste o caminho para o VS Code reconhecer a API.
 
 ## Equipe
 
@@ -249,26 +246,26 @@ O `.vscode/settings.json` espera o Robocode em `C:\robocode`. Se o seu estiver e
 <br><br>
 <table>
 <tr>
-<td align="center" width="220">
+<td align="center" valign="top" width="260">
 <a href="https://github.com/ccaiomatos">
 <img src="https://images.weserv.nl/?url=github.com/ccaiomatos.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="120" alt="Foto de Caio Cordeiro Matos"><br>
 <sub><b>Caio Cordeiro Matos</b></sub>
 </a><br>
-<a href="https://github.com/ccaiomatos"><img src="https://img.shields.io/badge/@ccaiomatos-009C3B?style=flat-square&logo=github&logoColor=white" alt="GitHub de Caio"></a>
+<a href="https://github.com/ccaiomatos"><img src="https://img.shields.io/badge/GitHub-ccaiomatos-009C3B?style=flat-square&logo=github&logoColor=white&labelColor=002776" alt="GitHub de Caio"></a>
 </td>
-<td align="center" width="220">
+<td align="center" valign="top" width="260">
 <a href="https://github.com/gabrielmarcone">
 <img src="https://images.weserv.nl/?url=github.com/gabrielmarcone.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="120" alt="Foto de Gabriel Marcone Magalhães Santos"><br>
 <sub><b>Gabriel Marcone Magalhães Santos</b></sub>
 </a><br>
-<a href="https://github.com/gabrielmarcone"><img src="https://img.shields.io/badge/@gabrielmarcone-FFDF00?style=flat-square&logo=github&logoColor=002776&labelColor=FFDF00" alt="GitHub de Gabriel"></a>
+<a href="https://github.com/gabrielmarcone"><img src="https://img.shields.io/badge/GitHub-gabrielmarcone-009C3B?style=flat-square&logo=github&logoColor=white&labelColor=002776" alt="GitHub de Gabriel"></a>
 </td>
-<td align="center" width="220">
+<td align="center" valign="top" width="260">
 <a href="https://github.com/joaoguilhermedss">
 <img src="https://images.weserv.nl/?url=github.com/joaoguilhermedss.png&w=240&h=240&fit=cover&mask=circle&maxage=7d" width="120" alt="Foto de João Guilherme dos Santos Souza"><br>
 <sub><b>João Guilherme dos Santos Souza</b></sub>
 </a><br>
-<a href="https://github.com/joaoguilhermedss"><img src="https://img.shields.io/badge/@joaoguilhermedss-002776?style=flat-square&logo=github&logoColor=white" alt="GitHub de João Guilherme"></a>
+<a href="https://github.com/joaoguilhermedss"><img src="https://img.shields.io/badge/GitHub-joaoguilhermedss-009C3B?style=flat-square&logo=github&logoColor=white&labelColor=002776" alt="GitHub de João Guilherme"></a>
 </td>
 </tr>
 </table>
