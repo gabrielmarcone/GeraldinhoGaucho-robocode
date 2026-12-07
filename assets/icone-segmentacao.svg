@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Segmentacao estatistica">
+<defs><clipPath id="c"><rect width="160" height="160" rx="34"/></clipPath></defs><g clip-path="url(#c)">
+<rect width="160" height="160" fill="#FFDF00"/>
+<rect x="22.0" y="34.0" width="20" height="20" rx="4" fill="#009C3B"><animate attributeName="fill" values="#009C3B;#FFFFFF;#009C3B" dur="3.2s" repeatCount="indefinite"/></rect>
+<rect x="46.0" y="34.0" width="20" height="20" rx="4" fill="#FFFFFF"><animate attributeName="fill" values="#FFFFFF;#FFFFFF;#FFFFFF" dur="4.1s" repeatCount="indefinite"/></rect>
+<rect x="70.0" y="34.0" width="20" height="20" rx="4" fill="#FFFFFF"><animate attributeName="fill" values="#FFFFFF;#009C3B;#FFFFFF" dur="3.6s" repeatCount="indefinite"/></rect>
+<rect x="94.0" y="34.0" width="20" height="20" rx="4" fill="#002776"><animate attributeName="fill" values="#002776;#FFFFFF;#002776" dur="2.5s" repeatCount="indefinite"/></rect>
+<rect x="118.0" y="34.0" width="20" height="20" rx="4" fill="#009C3B"><animate attributeName="fill" values="#009C3B;#009C3B;#009C3B" dur="2.5s" repeatCount="indefinite"/></rect>
+<rect x="22.0" y="58.0" width="20" height="20" rx="4" fill="#FFFFFF"><animate attributeName="fill" values="#FFFFFF;#002776;#FFFFFF" dur="3.3s" repeatCount="indefinite"/></rect>
+<rect x="46.0" y="58.0" width="20" height="20" rx="4" fill="#002776"><animate attributeName="fill" values="#002776;#FFFFFF;#002776" dur="4.4s" repeatCount="indefinite"/></rect>
+<rect x="70.0" y="58.0" width="20" height="20" rx="4" fill="#002776"><animate attributeName="fill" values="#002776;#002776;#002776" dur="3.6s" repeatCount="indefinite"/></rect>
+<rect x="94.0" y="58.0" width="20" height="20" rx="4" fill="#FFFFFF"><animate attributeName="fill" values="#FFFFFF;#002776;#FFFFFF" dur="3.6s" repeatCount="indefinite"/></rect>
+<rect x="118.0" y="58.0" width="20" height="20" rx="4" fill="#FFFFFF"><animate attributeName="fill" values="#FFFFFF;#FFFFFF;#FFFFFF" dur="2.5s" repeatCount="indefinite"/></rect>
+<rect x="22.0" y="82.0" width="20" height="20" rx="4" fill="#FFFFFF"><animate attributeName="fill" values="#FFFFFF;#009C3B;#FFFFFF" dur="3.3s" repeatCount="indefinite"/></rect>
+<rect x="46.0" y="82.0" width="20" height="20" rx="4" fill="#002776"><animate attributeName="fill" values="#002776;#FFFFFF;#002776" dur="3.6s" repeatCount="indefinite"/></rect>
+<rect x="70.0" y="82.0" width="20" height="20" rx="4" fill="#002776"><animate attributeName="fill" values="#002776;#002776;#002776" dur="2.8s" repeatCount="indefinite"/></rect>
+<rect x="94.0" y="82.0" width="20" height="20" rx="4" fill="#002776"><animate attributeName="fill" values="#002776;#002776;#002776" dur="3.7s" repeatCount="indefinite"/></rect>
+<rect x="118.0" y="82.0" width="20" height="20" rx="4" fill="#009C3B"><animate attributeName="fill" values="#009C3B;#FFFFFF;#009C3B" dur="3.6s" repeatCount="indefinite"/></rect>
+<rect x="22.0" y="106.0" width="20" height="20" rx="4" fill="#FFFFFF"><animate attributeName="fill" values="#FFFFFF;#002776;#FFFFFF" dur="2.5s" repeatCount="indefinite"/></rect>
+<rect x="46.0" y="106.0" width="20" height="20" rx="4" fill="#FFFFFF"><animate attributeName="fill" values="#FFFFFF;#009C3B;#FFFFFF" dur="3.8s" repeatCount="indefinite"/></rect>
+<rect x="70.0" y="106.0" width="20" height="20" rx="4" fill="#009C3B"><animate attributeName="fill" values="#009C3B;#009C3B;#009C3B" dur="3.4s" repeatCount="indefinite"/></rect>
+<rect x="94.0" y="106.0" width="20" height="20" rx="4" fill="#009C3B"><animate attributeName="fill" values="#009C3B;#009C3B;#009C3B" dur="3.0s" repeatCount="indefinite"/></rect>
+<rect x="118.0" y="106.0" width="20" height="20" rx="4" fill="#FFFFFF"><animate attributeName="fill" values="#FFFFFF;#002776;#FFFFFF" dur="4.0s" repeatCount="indefinite"/></rect>
+</g></svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="GuessFactor Targeting">
+<defs><clipPath id="c"><rect width="160" height="160" rx="34"/></clipPath></defs><g clip-path="url(#c)">
+<rect width="160" height="160" fill="#009C3B"/>
+<rect x="28.0" y="124" width="6.5" height="4" rx="1.5" fill="#FFDF00"/>
+<rect x="36.3" y="121" width="6.5" height="7" rx="1.5" fill="#FFDF00"/>
+<rect x="44.6" y="116" width="6.5" height="12" rx="1.5" fill="#FFDF00"/>
+<rect x="52.9" y="108" width="6.5" height="20" rx="1.5" fill="#FFDF00"/>
+<rect x="61.2" y="94" width="6.5" height="34" rx="1.5" fill="#FFDF00"/>
+<rect x="69.5" y="76" width="6.5" height="52" rx="1.5" fill="#FFDF00"/>
+<rect x="77.8" y="58" width="6.5" height="70" rx="1.5" fill="#FFFFFF"/>
+<rect x="86.1" y="70" width="6.5" height="58" rx="1.5" fill="#FFDF00"/>
+<rect x="94.4" y="92" width="6.5" height="36" rx="1.5" fill="#FFDF00"/>
+<rect x="102.7" y="106" width="6.5" height="22" rx="1.5" fill="#FFDF00"/>
+<rect x="111.0" y="116" width="6.5" height="12" rx="1.5" fill="#FFDF00"/>
+<rect x="119.3" y="121" width="6.5" height="7" rx="1.5" fill="#FFDF00"/>
+<rect x="127.6" y="124" width="6.5" height="4" rx="1.5" fill="#FFDF00"/>
+<g fill="none" stroke="#fff" stroke-width="3.5"><circle cx="81.1" cy="44" r="17"/>
+<path d="M81.1 20 v12 M81.1 56 v12 M57.1 44 h12 M93.1 44 h12"/>
+<animateTransform attributeName="transform" type="translate" values="-30 0; 0 0; 0 0; -30 0" keyTimes="0;.4;.8;1" dur="3s" repeatCount="indefinite"/></g>
+<rect x="20" y="130" width="120" height="3" rx="1.5" fill="#fff" fill-opacity=".55"/>
+</g></svg>
